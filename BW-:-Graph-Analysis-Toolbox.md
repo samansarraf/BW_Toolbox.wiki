@@ -17,3 +17,17 @@
 6. Select the excel file which includes the information about the order of ROIs and number of Modules. (See Appendix and attachment)
 7. If your MATLAB supports Parallel Computing toolbox, you enter “1” if not enter “2”. Due to some version conflict, the Parallel Computing may not work properly. You are encouraged to run B/W without Parallel Computing toolbox.
 ![You need to enter 1 for parallel processing or enter 2 for normal processing](https://github.com/samansarraf/BW_Toolbox/blob/WikiImages/003.png)
+
+8. To run this code, you need to use a PC (Windows) with a Microsoft Excel already installed.
+9. The toolbox generates four sets of results:
+    a. Between and Within Measures per subject
+        *. File name: Subject_???.xlsx (Subject_1.xlsx for subject #1)
+    b. Summary of B/W measures for all subjects in one file
+        *. Summary_report.xlsx
+    c. Correlation values for all subjects stored in one excel file
+        *. CorrMat_allsubjects.xlsx
+    d. Matlab structure including all the results mentioned above
+        *. BW_results.mat
+10. If you have the parallel computing toolbox installed in MATLAB, the code will run in parallel for when generating per subject file.
+11. Do not open or close Excel while the code is running.
+12. The toolbox provides you an option to re-assign the networks and also an option of using sub networks. All you need to do is to update / correct your excel file. See the Appendix for more information.
