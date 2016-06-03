@@ -34,4 +34,7 @@
 10. If you have the parallel computing toolbox installed in MATLAB, the code will run in parallel for when generating per subject file.
 11. Do not open or close Excel while the code is running.
 12. The toolbox provides you an option to re-assign the networks and also an option of using sub networks. All you need to do is to update / correct your excel file. See the Appendix for more information.
-
+![You select the output folder (left).](https://github.com/samansarraf/BW_Toolbox/blob/WikiImages/004.png)
+![Select the .mat file (CONN result) (left). ](https://github.com/samansarraf/BW_Toolbox/blob/WikiImages/005_01.png)
+![Select the excel file including ROIs and Modules information)(Right)]
+(https://github.com/samansarraf/BW_Toolbox/blob/WikiImages/005_02.png)
