@@ -39,6 +39,13 @@
 ![Select the excel file including ROIs and Modules information)(Right)]
 (https://github.com/samansarraf/BW_Toolbox/blob/WikiImages/005_02.png)
 
+# **Important Updates:**
+
+* By calling “**BW noexcel**”, the toolbox only saves the MATLAB structure that saves time and huge computation. It enables users to perform their own results manipulation if no excel files are required.
+* By calling “**BW summary**”, the toolbox saves the MATLAB structure and summary and CorrMat_allsubjects excel files. 
+
+
+
 # **Appendix:**
 
 Between and Within Measures definition: (The equivalent of excel functions is provided, see also the example attached)
