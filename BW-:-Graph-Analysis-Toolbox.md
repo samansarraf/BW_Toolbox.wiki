@@ -89,6 +89,8 @@ Number of all ROIs in other networks (Counting all possible connections between 
 
 **Total**= Total number all ROIs having correlation values greater than threshold
 
+**N.B:** Two metrics presented and used in the paper are **Ave_W** and **Avg_B**.
+
 # **Excel file including the ROIs order and Module information:**
 
 You need to create an excel file and in the first sheet, you may want to provide detailed information about ROIs and Modules for your track. The first sheet is not read by the toolbox.
